@@ -1,0 +1,26 @@
+.watchlist-banner {
+  background: linear-gradient(135deg, #0d1a0a 0%, #0d2a0a 100%);
+  border: 1px solid #1a3d15;
+  border-radius: var(--radius);
+  padding: 24px;
+  margin-bottom: 28px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.watchlist-banner .wl-icon {
+  font-size: 48px;
+}
+
+.watchlist-banner .wl-count {
+  font-family: var(--font-display);
+  font-size: 40px;
+  color: #ffd166;
+  line-height: 1;
+}
+
+.watchlist-banner .wl-label {
+  font-size: 13px;
+  color: var(--muted);
+}

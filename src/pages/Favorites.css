@@ -1,0 +1,26 @@
+.fav-banner {
+  background: linear-gradient(135deg, #1a0a0a 0%, #2d0a0a 100%);
+  border: 1px solid #3d1515;
+  border-radius: var(--radius);
+  padding: 24px;
+  margin-bottom: 28px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.fav-banner .fav-icon {
+  font-size: 48px;
+}
+
+.fav-banner .fav-count {
+  font-family: var(--font-display);
+  font-size: 40px;
+  color: var(--accent);
+  line-height: 1;
+}
+
+.fav-banner .fav-label {
+  font-size: 13px;
+  color: var(--muted);
+}

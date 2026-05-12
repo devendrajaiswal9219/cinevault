@@ -1,0 +1,38 @@
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 16px;
+  margin-bottom: 36px;
+}
+
+.section-heading {
+  font-family: var(--font-display);
+  font-size: 22px;
+  letter-spacing: 2px;
+  margin-bottom: 16px;
+  margin-top: 8px;
+}
+
+.genre-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 36px;
+}
+
+.genre-tile {
+  border-radius: 8px;
+  padding: 10px 16px;
+  min-width: 100px;
+  text-align: center;
+}
+
+.genre-count {
+  font-family: var(--font-display);
+  font-size: 28px;
+}
+
+.genre-name {
+  font-size: 12px;
+  color: #aaa;
+}

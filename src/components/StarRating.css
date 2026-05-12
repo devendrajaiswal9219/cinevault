@@ -1,0 +1,16 @@
+.star-rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.stars {
+  color: #ffd166;
+  letter-spacing: 1px;
+  font-size: 13px;
+}
+
+.rating-num {
+  color: #aaa;
+  font-size: 11px;
+}
